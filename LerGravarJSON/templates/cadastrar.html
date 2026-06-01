@@ -1,0 +1,288 @@
+<!-- ========================= -->
+<!-- cadastro.html -->
+<!-- Página de Cadastro Star Wars -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cadastro Jedi</title>
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      background:
+      radial-gradient(circle at top, rgba(255,232,31,0.08), transparent 30%),
+      linear-gradient(to bottom, #020617, #000);
+    }
+
+    .stars{
+      background-image:
+      radial-gradient(white 1px, transparent 1px),
+      radial-gradient(white 1px, transparent 1px);
+      background-size: 60px 60px;
+      background-position: 0 0, 30px 30px;
+      opacity: .15;
+    }
+
+    .glow{
+      text-shadow: 0 0 12px #ffe81f;
+    }
+  </style>
+</head>
+
+<body class="text-white min-h-screen relative overflow-x-hidden">
+
+  <!-- Fundo estrelado -->
+  <div class="stars absolute inset-0"></div>
+
+  <!-- NAVBAR -->
+  <header class="relative z-20 border-b border-yellow-500/20 bg-black/50 backdrop-blur-md">
+
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="index.html" class="text-3xl font-black text-yellow-400 glow">
+        STAR WARS
+      </a>
+
+      <!-- Menu -->
+      <nav class="flex items-center gap-6 text-sm md:text-base">
+
+        <a
+          href="/"
+          class="hover:text-yellow-400 transition"
+        >
+          Início
+        </a>
+
+        <a
+          href="/cadastrar"
+          class="text-yellow-400 font-semibold"
+        >
+          Cadastro
+        </a>
+
+        <a
+          href="/sobre"
+          class="hover:text-yellow-400 transition"
+        >
+          Sobre
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main class="relative z-10 flex items-center justify-center px-6 py-20">
+
+    <div class="w-full max-w-6xl grid lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Texto lateral -->
+      <section>
+
+        <span class="inline-block px-4 py-2 bg-yellow-400/10 border border-yellow-400/20 rounded-full text-yellow-300 text-sm mb-6">
+          Academia Jedi
+        </span>
+
+        <h1 class="text-5xl md:text-6xl font-black leading-tight mb-6">
+          Faça Parte da
+          <span class="text-yellow-400 glow">
+            Resistência
+          </span>
+        </h1>
+
+        <p class="text-gray-300 text-lg leading-relaxed mb-8">
+          Crie sua conta e embarque em uma jornada épica pela galáxia.
+          Escolha seu caminho, domine a Força e descubra os mistérios
+          do universo Star Wars.
+        </p>
+
+        <!-- Cards -->
+        <div class="grid sm:grid-cols-2 gap-5">
+
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 backdrop-blur-md">
+            <div class="text-3xl mb-3">⚔️</div>
+
+            <h3 class="font-bold text-lg mb-2">
+              Ordem Jedi
+            </h3>
+
+            <p class="text-gray-400 text-sm">
+              Proteja a galáxia utilizando o lado luminoso da Força.
+            </p>
+          </div>
+
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 backdrop-blur-md">
+            <div class="text-3xl mb-3">🚀</div>
+
+            <h3 class="font-bold text-lg mb-2">
+              Frota Rebelde
+            </h3>
+
+            <p class="text-gray-400 text-sm">
+              Pilote naves lendárias e lute contra o império.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- FORMULÁRIO -->
+      <section class="bg-white/5 border border-yellow-500/20 rounded-3xl p-8 md:p-10 backdrop-blur-xl shadow-2xl">
+
+        <div class="mb-8">
+
+          <h2 class="text-4xl font-black text-yellow-400 mb-3">
+            Cadastro
+          </h2>
+
+          <p class="text-gray-400">
+            Complete seus dados para entrar na galáxia.
+          </p>
+
+        </div>
+
+        <form method="POST" action="/cadastrar" id="formCadastro" class="space-y-5">
+
+          <!-- Nome -->
+          <div>
+            <label class="block mb-2 text-sm text-gray-300">
+              Nome Completo
+            </label>
+
+            <input
+              name="nome"
+              type="text"
+              required
+              placeholder="Luke Skywalker"
+              class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded-xl focus:border-yellow-400 focus:ring-2 focus:ring-yellow-400/30 outline-none transition"
+            />
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label class="block mb-2 text-sm text-gray-300">
+              E-mail
+            </label>
+
+            <input
+              name="email"
+              type="email"
+              required
+              placeholder="jedi@galaxia.com"
+              class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded-xl focus:border-yellow-400 focus:ring-2 focus:ring-yellow-400/30 outline-none transition"
+            />
+          </div>
+
+          <!-- Senha -->
+          <div>
+            <label class="block mb-2 text-sm text-gray-300">
+              Senha
+            </label>
+
+            <input
+              name="senha"
+              type="password"
+              required
+              placeholder="********"
+              class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded-xl focus:border-yellow-400 focus:ring-2 focus:ring-yellow-400/30 outline-none transition"
+            />
+          </div>
+
+          <!-- Classe -->
+          <div>
+            <label class="block mb-2 text-sm text-gray-300">
+              Escolha seu caminho
+            </label>
+
+            <select
+              name="caminho"
+              class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded-xl focus:border-yellow-400 focus:ring-2 focus:ring-yellow-400/30 outline-none transition"
+            >
+              <option>Jedi</option>
+              <option>Sith</option>
+              <option>Caçador de Recompensas</option>
+              <option>Piloto Rebelde</option>
+              <option>Mandaloriano</option>
+            </select>
+          </div>
+          <div>
+            <label class="block mb-2 text-sm text-gray-300">
+              Personagem Favorito
+            </label>
+
+            <select
+              name="personagem"
+              class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded-xl focus:border-yellow-400 focus:ring-2 focus:ring-yellow-400/30 outline-none transition"
+            >
+              <option>Anakin</option>
+              <option>Obiwan</option>
+              <option>Luke</option>
+              <option>Dart Vader</option>
+              <option>Kyloran</option>
+            </select>
+          </div>
+
+          <!-- Checkbox -->
+          <div class="flex items-start gap-3 text-sm text-gray-400">
+            <input type="checkbox" class="mt-1 accent-yellow-400" required />
+
+            <p>
+              Concordo com os termos da Ordem Galáctica e aceito
+              utilizar a Força com responsabilidade.
+            </p>
+          </div>
+
+          <!-- Botão -->
+          <button
+            type="submit"
+            class="w-full bg-yellow-400 text-black font-bold py-4 rounded-xl hover:scale-[1.02] hover:shadow-lg hover:shadow-yellow-400/20 transition duration-300"
+          >
+            Entrar para a Galáxia
+          </button>
+
+        </form>
+
+        <!-- Mensagem -->
+        <div
+          id="mensagem"
+          class="hidden mt-6 bg-green-500/10 border border-green-500/30 text-green-400 px-4 py-3 rounded-xl text-center"
+        >
+          Cadastro realizado com sucesso 🚀
+        </div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- JS -->
+  <script>
+    const form = document.getElementById("formCadastro");
+    const mensagem = document.getElementById("mensagem");
+
+    /*form.addEventListener("submit", function(e){
+      e.preventDefault();
+
+      mensagem.classList.remove("hidden");
+
+      form.reset();
+
+      setTimeout(() => {
+        mensagem.classList.add("hidden");
+      }, 4000);
+    });*/
+  </script>
+
+</body>
+</html>

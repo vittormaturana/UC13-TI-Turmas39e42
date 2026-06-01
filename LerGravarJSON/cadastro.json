@@ -1,0 +1,16 @@
+[
+  {
+    "nome": "Vittor",
+    "email": "teste@gmail.com",
+    "senha": "12345",
+    "caminho": "Caçador de Recompensas",
+    "personagem": "Luke"
+  },
+  {
+    "nome": "kauan",
+    "email": "teste@gmail.com",
+    "senha": "12345",
+    "caminho": "Jedi",
+    "personagem": "Luke"
+  }
+]

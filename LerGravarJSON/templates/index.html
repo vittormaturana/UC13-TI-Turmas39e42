@@ -1,0 +1,133 @@
+<!-- ========================= -->
+<!-- index.html -->
+<!-- Página Inicial Star Wars -->
+<!-- ========================= -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Star Wars Universe</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      background: radial-gradient(circle at top, #111827, #000);
+    }
+
+    .stars{
+      background-image:
+      radial-gradient(white 1px, transparent 1px),
+      radial-gradient(white 1px, transparent 1px);
+      background-size: 50px 50px;
+      background-position: 0 0, 25px 25px;
+      opacity: .2;
+    }
+
+    .glow{
+      text-shadow: 0 0 10px #ffe81f;
+    }
+  </style>
+</head>
+
+<body class="text-white min-h-screen relative overflow-x-hidden">
+  <div class="stars absolute inset-0"></div>
+
+  <!-- NAVBAR -->
+  <header class="relative z-10 border-b border-yellow-500/20 bg-black/40 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-3xl font-extrabold text-yellow-400 glow">
+        STAR WARS
+      </h1>
+
+      <nav class="flex gap-6 text-sm md:text-base">
+        <a href="/" class="hover:text-yellow-400 transition">Início</a>
+        <a href="/cadastrar" class="hover:text-yellow-400 transition">Cadastro</a>
+        <a href="/sobre" class="hover:text-yellow-400 transition">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative z-10 py-28 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <h2 class="text-5xl md:text-7xl font-black leading-tight mb-6">
+          Explore a
+          <span class="text-yellow-400 glow">Galáxia</span>
+        </h2>
+
+        <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+          Entre no universo épico de Star Wars e descubra personagens,
+          planetas, naves e aventuras lendárias da saga mais famosa da galáxia.
+        </p>
+
+        <div class="flex gap-4">
+          <a href="/cadastrar"
+             class="bg-yellow-400 text-black px-6 py-3 rounded-xl font-bold hover:scale-105 transition">
+             Tornar-se Membro
+          </a>
+
+          <a href="/sobre"
+             class="border border-yellow-400 px-6 py-3 rounded-xl hover:bg-yellow-400 hover:text-black transition">
+             Saiba Mais
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white/5 border border-yellow-500/20 rounded-3xl p-8 backdrop-blur-xl shadow-2xl">
+        <img
+          src="https://images.unsplash.com/photo-1547700055-b61cacebece9?q=80&w=1200&auto=format&fit=crop"
+          class="rounded-2xl mb-6"
+          alt="Star Wars"
+        />
+
+        <h3 class="text-2xl font-bold mb-3 text-yellow-400">
+          A Força Está com Você
+        </h3>
+
+        <p class="text-gray-300 leading-relaxed">
+          Descubra histórias incríveis, junte-se à resistência e viva aventuras
+          intergalácticas em uma experiência moderna inspirada no universo Star Wars.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CARDS -->
+  <section class="relative z-10 max-w-6xl mx-auto px-6 pb-24">
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-yellow-400 transition">
+        <div class="text-4xl mb-4">🚀</div>
+        <h4 class="text-xl font-bold mb-2">Naves</h4>
+        <p class="text-gray-400">
+          Explore as naves mais icônicas da saga como Millennium Falcon e X-Wing.
+        </p>
+      </div>
+
+      <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-yellow-400 transition">
+        <div class="text-4xl mb-4">⚔️</div>
+        <h4 class="text-xl font-bold mb-2">Jedi & Sith</h4>
+        <p class="text-gray-400">
+          Conheça os maiores mestres da Força e os vilões mais temidos da galáxia.
+        </p>
+      </div>
+
+      <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-yellow-400 transition">
+        <div class="text-4xl mb-4">🌌</div>
+        <h4 class="text-xl font-bold mb-2">Planetas</h4>
+        <p class="text-gray-400">
+          Viaje por Tatooine, Coruscant, Naboo e muitos outros mundos incríveis.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
